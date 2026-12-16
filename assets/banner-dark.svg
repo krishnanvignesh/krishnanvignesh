@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Vignesh Anand Krishnan — Senior AI and Distributed Backend Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Vignesh Anand Krishnan — AI and Systems Architect">
   <rect x="0.75" y="0.75" width="1198.5" height="158.5" rx="12" fill="#141210" stroke="#2f2a24" stroke-width="1.5"/>
   <line x1="44" y1="36" x2="100" y2="36" stroke="#d4a259" stroke-width="2"/>
   <text x="44" y="84" fill="#f3ede2" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="400" letter-spacing="-0.4">Vignesh Anand Krishnan</text>
-  <text x="44" y="118" fill="#a89e90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="0.4">Senior AI &amp; Distributed Backend Engineer · 9+ Years · New Delhi / Gurugram</text>
+  <text x="44" y="118" fill="#a89e90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="0.4">AI &amp; Systems Architect · ~10 Years · Forward-Deployed AI · New Delhi / Gurugram</text>
   <g transform="translate(1110, 80)">
     <circle cx="0" cy="0" r="30" fill="#1b1815" stroke="#d4a259" stroke-opacity="0.45" stroke-width="1.2"/>
-    <text x="0" y="11" text-anchor="middle" fill="#e7bc74" font-family="Georgia, serif" font-size="32">&#9822;</text>
+    <text x="0" y="11" text-anchor="middle" fill="#e7bc74" font-family="Georgia, serif" font-size="32">&#10022;</text>
   </g>
 </svg>

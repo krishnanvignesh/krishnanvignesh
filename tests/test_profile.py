@@ -17,9 +17,9 @@ def test_dual_theme_banners_exist_and_are_valid_svg():
 
 def test_readme_contains_required_sections_and_no_bloat_or_leaks():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for heading in ("Selected Public Work", "Career Highlights"):
+    for heading in ("Selected Public Work", "Architecture &amp; Career Highlights"):
         assert heading in readme, f"Missing section: {heading}"
-    for expected in ("Courtroom", "NGO-Farmer-Analysis", "Wood Mackenzie", "Delhivery", "https://krishnanvignesh.github.io/"):
+    for expected in ("AI &amp; Systems Architect", "Courtroom", "NGO-Farmer-Analysis", "Wood Mackenzie", "Delhivery", "https://krishnanvignesh.github.io/"):
         assert expected in readme, f"Missing expected entry: {expected}"
     for forbidden in (
         "github-readme-stats.vercel.app",
