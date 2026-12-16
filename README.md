@@ -1,54 +1,35 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img alt="Vignesh Anand Krishnan — Senior AI and Systems Engineer" src="assets/banner-dark.svg" width="100%" />
+  <img alt="Vignesh Anand Krishnan — Senior AI and Distributed Backend Engineer" src="assets/banner-dark.svg" width="100%" />
 </picture>
 
 <p align="center">
-  <a href="https://krishnanvignesh.github.io/"><strong>Personal Website &amp; Case Studies</strong></a> ·
-  <a href="https://krishnanvignesh.github.io/courtroom/">Courtroom Interactive Demo</a> ·
-  <a href="https://pypi.org/project/agent-courtroom/">PyPI</a> ·
-  <a href="https://www.linkedin.com/in/vignesh-krishnan/">LinkedIn</a>
+  <a href="https://krishnanvignesh.github.io/"><strong>Interactive Portfolio</strong></a> ·
+  <a href="https://krishnanvignesh.github.io/?view=clean">Clean Resume View</a> ·
+  <a href="https://krishnanvignesh.github.io/courtroom/">Courtroom Demo</a> ·
+  <a href="https://www.linkedin.com/in/vignesh-krishnan/">LinkedIn</a> ·
+  <a href="mailto:krishnanvignesh@outlook.com">Email</a>
 </p>
 
-I design and ship **deterministic harnesses, guardrails, and production systems for AI agents**. Most AI demos stop at prompting; my work focuses on AST-level enforcement, crash-safe tool execution, multi-agent decision pipelines, and systems that verify themselves under real-world failure modes.
+Hey — I'm **Vignesh**, a backend and AI systems engineer with **9+ years of experience** building high-throughput distributed platforms and deterministic AI workflows. Currently Senior Engineer at **Wood Mackenzie** (previously **Delhivery**, **Cians Analytics**, **Aquevix**, and **Aon**) and pursuing an **M.Sc. in AI** at Scaler.
 
 ---
 
-### Selected Work
+### Selected Public Work
 
-| Project | What it is | Proof &amp; Links |
-|---|---|---|
-| [**Courtroom**](https://github.com/krishnanvignesh/courtroom) | Open-source anti-cheat harness &amp; AST-stripped blind testing for coding agents (Claude Code, Codex, Cursor, Antigravity, MCP, GitHub Action). | **20/20** recall · **0%** FP · **&lt;1.1 ms** pre-guard · [PyPI](https://pypi.org/project/agent-courtroom/) · [Live Demo](https://krishnanvignesh.github.io/courtroom/) · [Case Study](https://krishnanvignesh.github.io/work/courtroom/) |
-| [**TradingAgents Live**](https://krishnanvignesh.github.io/work/trading-agents/) *(private)* | Multi-agent LangGraph NSE trading daemon on Zerodha Kite with a custom zero-dep visual node-graph strategy builder (`power-link`) and per-strategy capital silos. | **1,004+** tests · **+15.5%** 24-mo replay alpha (Varsity trend) · [Architecture Case Study](https://krishnanvignesh.github.io/work/trading-agents/) |
-| [**AP Agent Harness**](https://github.com/krishnanvignesh/fourx-take-home) | Direct-SDK (`anthropic` / `openai`) accounts-payable CLI agent with live model switching, AES-256-GCM at-rest state, and `SIGINT`/`SIGKILL`-safe posting. | Zero framework bloat · fail-closed crypto · [Repo](https://github.com/krishnanvignesh/fourx-take-home) · [Case Study](https://krishnanvignesh.github.io/work/ap-agent-harness/) |
-| [**OpenEnv RL Environments**](https://krishnanvignesh.github.io/work/openenv-environments/) | OpenEnv-compliant RL simulations: **Energy Grid Control Room** (micro-grid battery load balancer with 3 graded scenarios) &amp; [**Multi-Agent Task Manager**](https://github.com/krishnanvignesh/ScalerHackathon-AI-Manager). | Deterministic `0.0–1.0` graders · Dockerized OpenEnv · [Public Repo](https://github.com/krishnanvignesh/ScalerHackathon-AI-Manager) · [Case Study](https://krishnanvignesh.github.io/work/openenv-environments/) |
-| [**Ox-ford Academy**](https://krishnanvignesh.github.io/work/oxford-academy/) *(private)* | Full-stack React + Express + PostgreSQL LMS &amp; CRM with 4-role RBAC, later re-architected and frozen to a `$0`/mo static edge architecture. | Multi-role RBAC + zero-cost static migration · [Case Study](https://krishnanvignesh.github.io/work/oxford-academy/) |
+- [**Courtroom**](https://github.com/krishnanvignesh/courtroom) — Open-source deterministic anti-cheat harness &amp; AST-stripped blind spec testing for AI coding agents (Claude Code, Codex, Cursor, Antigravity, MCP server, GitHub Action). Published on [PyPI (`agent-courtroom`)](https://pypi.org/project/agent-courtroom/) · [Interactive Demo](https://krishnanvignesh.github.io/courtroom/).
+- [**NGO-Farmer-Analysis**](https://github.com/krishnanvignesh/NGO-Farmer-Analysis) — Community web platform built for SS-SWERA NGO to digitize and analyze farmer crop yield data and cultivation methods.
+- *In the workshop:* quietly iterating in private on autonomous multi-agent workflows and lightweight production web tools.
 
----
+### Career Highlights
 
-### Engineering Focus
-
-- **Deterministic agent guardrails:** Enforcing invariants in ASTs, shell hooks, and blind tests instead of hoping system prompts hold under drift.
-- **Provider-agnostic agent harnesses:** Canonical message logs, strict schema validation, human-in-the-loop pause/resume, and crash recovery.
-- **Autonomous decision &amp; RL systems:** Multi-agent debate graphs, regime-aware rule engines, OpenEnv simulations, and replay backtesting with hard risk bounds.
-- **Zero-waste architecture:** Pure stdlib where dependencies hurt, static compilation where servers aren't paying rent.
+- **Wood Mackenzie (2024–Present · Senior Engineer):** Architected a hybrid **AWS Bedrock (Claude Haiku) + rule-engine** permitting product lifting accuracy from ~35% (AI-only) to **&gt;98%** across 3,304 energy projects; shipped **Doc-Gen-AI** across 50 repos (-40% effort); lifted EPEX Kafka completeness 60% → 100%; led Python 3.9 → 3.12 migration across 50 microservices &amp; 750+ scrapers.
+- **Delhivery (2021–2024 · Senior Software Developer):** Built a **Redis + Kafka** load-pulsing &amp; back-pressure architecture sustaining **1M+ requests/minute** across 100 delivery centres; decomposed monoliths into **Go &amp; Python microservices on Kubernetes** and AWS (Lambda, Kinesis, DynamoDB).
+- **Earlier (2017–2021 · Cians Analytics, Aquevix, Aon):** AWS S3 financial data pipelines (+50% acquisition speed), Django/NLP tooling, and a Golang / Hyperledger Fabric B2B blockchain PoC (**Impromptu Recognition Award**, Aon).
 
 ---
 
-### Stack
+<sub>Python · Go · AWS (Bedrock, Lambda, Kinesis, S3) · Kafka · Redis · Kubernetes · MCP · Agentic Systems</sub>
 
-| Area | Tools |
-|---|---|
-| **Languages** | Python 3.11+, TypeScript, SQL |
-| **AI &amp; Agents** | MCP, Anthropic / OpenAI / Gemini SDKs, LangGraph, OpenEnv, deterministic AST &amp; hook guardrails |
-| **Web &amp; Backend** | FastAPI, React, Vite, Express, PostgreSQL, SQLite, zero-build HTML/CSS/JS |
-| **Infra &amp; Verification** | Docker, GitHub Actions, GitHub Pages, DigitalOcean, Cloudflare, pytest, Playwright |
-
----
-
-### Connect
-
-- **Website, Architecture Case Studies &amp; Notes:** [krishnanvignesh.github.io](https://krishnanvignesh.github.io/)
-- **LinkedIn:** [linkedin.com/in/vignesh-krishnan](https://www.linkedin.com/in/vignesh-krishnan/)
-- **Consulting &amp; Collaboration:** Available selectively for technical consulting and advisory on AI agent harnesses, deterministic guardrails, evals, and production agent architecture — reach out via [LinkedIn](https://www.linkedin.com/in/vignesh-krishnan/) or [krishnanvignesh.github.io/#collaborate](https://krishnanvignesh.github.io/#collaborate).
+<sub>Off the clock: chess, God of War, racing games, FPS, and League of Legends.</sub>

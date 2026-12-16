@@ -13,25 +13,30 @@ def test_dual_theme_banners_exist_and_are_valid_svg():
         assert tree.getroot().tag.endswith("svg")
         text = path.read_text(encoding="utf-8")
         assert "Vignesh Anand Krishnan" in text
-        assert "Wood Mackenzie" not in text
 
 
-def test_readme_contains_required_sections_and_no_bloat():
+def test_readme_contains_required_sections_and_no_bloat_or_leaks():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for heading in ("Selected Work", "Engineering Focus", "Stack", "Connect"):
+    for heading in ("Selected Public Work", "Career Highlights"):
         assert heading in readme, f"Missing section: {heading}"
+    for expected in ("Courtroom", "NGO-Farmer-Analysis", "Wood Mackenzie", "Delhivery", "https://krishnanvignesh.github.io/"):
+        assert expected in readme, f"Missing expected entry: {expected}"
     for forbidden in (
         "github-readme-stats.vercel.app",
         "github-profile-trophy",
         "streak-stats.demolab.com",
-        "Wood Mackenzie",
         "QF1355",
         "super-secure-dashboard-token",
+        "9873906651",
+        "919952582236",
+        "TradingAgents",
+        "Zerodha",
+        "Ox-ford",
+        "fourx-take-home",
+        "ScalerHackathon",
     ):
         assert forbidden not in readme, f"Forbidden content found: {forbidden}"
     assert "prefers-color-scheme: dark" in readme
-    assert "https://krishnanvignesh.github.io/" in readme
-    assert "consulting" in readme.lower() or "advisory" in readme.lower()
 
 
 def test_readme_local_assets_exist():
