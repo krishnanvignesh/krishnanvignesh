@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Vignesh Anand Krishnan — Senior AI and Systems Engineer">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect width="1200" height="280" rx="16"/>
+    </clipPath>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1117"/>
+      <stop offset="60%" stop-color="#141722"/>
+      <stop offset="100%" stop-color="#181c2c"/>
+    </linearGradient>
+    <linearGradient id="top-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ea8de"/>
+      <stop offset="50%" stop-color="#2ec4b6"/>
+      <stop offset="100%" stop-color="#f5b942"/>
+    </linearGradient>
+    <radialGradient id="glow-a" cx="85%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#4ea8de" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4ea8de" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-b" cx="72%" cy="82%" r="28%">
+      <stop offset="0%" stop-color="#2ec4b6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2ec4b6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2c334a" stroke-opacity="0.32" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect width="1200" height="280" fill="url(#bg-dark)"/>
+    <rect width="1200" height="280" fill="url(#grid-dark)"/>
+    <rect width="1200" height="280" fill="url(#glow-a)"/>
+    <rect width="1200" height="280" fill="url(#glow-b)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#top-bar)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="278" rx="15" fill="none" stroke="#2c334a" stroke-width="1.5"/>
+
+  <!-- Left identity block -->
+  <circle cx="62" cy="54" r="5" fill="#2ec4b6"/>
+  <text x="78" y="59" fill="#2ec4b6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2">KRISHNANVIGNESH · NEW DELHI, INDIA</text>
+
+  <text x="56" y="114" fill="#f1f5f9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Vignesh Anand Krishnan</text>
+  <text x="56" y="150" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="500">Senior AI &amp; Systems Engineer</text>
+  <text x="56" y="177" fill="#9aa5b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17">Deterministic agent harnesses, guardrails &amp; autonomous production systems.</text>
+
+  <g transform="translate(56, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="166" height="32" rx="7" fill="#1a1e2c" stroke="#36405e"/>
+    <text x="83" y="20.5" text-anchor="middle" fill="#f5b942">AGENT GUARDRAILS</text>
+
+    <rect x="178" y="0" width="182" height="32" rx="7" fill="#1a1e2c" stroke="#36405e"/>
+    <text x="269" y="20.5" text-anchor="middle" fill="#4ea8de">MULTI-AGENT SYSTEMS</text>
+
+    <rect x="372" y="0" width="146" height="32" rx="7" fill="#1a1e2c" stroke="#36405e"/>
+    <text x="445" y="20.5" text-anchor="middle" fill="#2ec4b6">MCP &amp; DEVTOOLS</text>
+
+    <rect x="530" y="0" width="188" height="32" rx="7" fill="#1a1e2c" stroke="#36405e"/>
+    <text x="624" y="20.5" text-anchor="middle" fill="#a78bfa">PYTHON · TYPESCRIPT</text>
+  </g>
+
+  <!-- Right minimal systems schematic -->
+  <g transform="translate(888, 42)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="0" y="0" width="260" height="196" rx="12" fill="#121622" stroke="#2c334a" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#64748b" font-size="10.5" letter-spacing="1.4">DETERMINISTIC LOOP</text>
+    <line x1="16" y1="36" x2="244" y2="36" stroke="#22273a"/>
+
+    <rect x="16" y="48" width="228" height="34" rx="7" fill="#1a1e2c" stroke="#4ea8de" stroke-opacity="0.6"/>
+    <circle cx="32" cy="65" r="4" fill="#4ea8de"/>
+    <text x="46" y="69" fill="#e2e8f0" font-size="12">Agent / LLM Action</text>
+
+    <line x1="130" y1="82" x2="130" y2="98" stroke="#414c6e" stroke-width="1.5"/>
+
+    <rect x="16" y="98" width="228" height="34" rx="7" fill="#1a1e2c" stroke="#f5b942" stroke-opacity="0.65"/>
+    <circle cx="32" cy="115" r="4" fill="#f5b942"/>
+    <text x="46" y="119" fill="#f5b942" font-size="12">AST &amp; Hook Guard ($0)</text>
+
+    <line x1="130" y1="132" x2="130" y2="148" stroke="#414c6e" stroke-width="1.5"/>
+
+    <rect x="16" y="148" width="228" height="34" rx="7" fill="#1a1e2c" stroke="#2ec4b6" stroke-opacity="0.65"/>
+    <circle cx="32" cy="165" r="4" fill="#2ec4b6"/>
+    <text x="46" y="169" fill="#2ec4b6" font-size="12">Verified Production Ship</text>
+  </g>
+</svg>
